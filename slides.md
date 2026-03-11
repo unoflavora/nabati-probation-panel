@@ -11,9 +11,13 @@ canvasWidth: 980
 <img src="/nabati-logo.png" class="cover-logo" />
 
 <div class="cover-content">
-  <h1>Performance Management<br>2021<br><span class="accent">Guideline</span></h1>
-  <p class="company">PT KALDU SARI NABATI INDONESIA</p>
-  <p class="dept">Talent Management - Corporate Human Capital</p>
+  <h1>Probation Panel<br><span class="accent">Presentation</span></h1>
+  <h2 class="name">Imam Syahid Hudzaifah</h2>
+  <p class="role">IT Enterprise Application Functional – HC</p>
+  <div class="bottom-info">
+    <p>Global Corporate IT - IT Enterprise</p>
+    <p>PT Kaldu Sari Nabati Indonesia</p>
+  </div>
 </div>
 
 <div class="tri-1"></div>
@@ -59,17 +63,28 @@ h1 {
 .accent {
   color: #E84855;
 }
-.company {
-  color: white;
-  font-size: 0.85em;
-  font-weight: bold;
-  margin-top: 1.5em;
-  letter-spacing: 0.5px;
+h2.name {
+  color: #FFFFFF !important;
+  font-size: 1.3em !important;
+  font-weight: 900 !important;
+  margin-top: 1.5em !important;
+  margin-bottom: 0.2em !important;
+  border: none !important;
 }
-.dept {
-  color: rgba(255,255,255,0.85);
-  font-size: 0.8em;
-  font-weight: bold;
+.role {
+  color: rgba(255,255,255,0.65) !important;
+  font-size: 0.75em;
+  font-weight: normal;
+  margin: 0;
+}
+.bottom-info {
+  margin-top: 3em;
+}
+.bottom-info p {
+  color: rgba(255,255,255,0.55) !important;
+  font-size: 0.65em;
+  line-height: 1.5;
+  margin: 0;
 }
 .tri-1 {
   position: absolute;
@@ -89,15 +104,14 @@ h1 {
 
 ---
 
-# OUTLINE
+# Presentation Outline
 
 <div class="outline-items">
-  <div class="outline-item primary">
-    <p>1. Performance Appraisal Guideline</p>
-  </div>
-  <div class="outline-item secondary">
-    <p>2. Performance Appraisal Timeline</p>
-  </div>
+  <div class="outline-item dark"><p>1. Personal Data</p></div>
+  <div class="outline-item mid"><p>2. Job Description & Organization Structure</p></div>
+  <div class="outline-item dark"><p>3. Problem Analysis & Solutions Implemented</p></div>
+  <div class="outline-item mid"><p>4. Key Performance Indicators (KPI)</p></div>
+  <div class="outline-item dark"><p>5. Action Plan</p></div>
 </div>
 
 <style>
@@ -133,15 +147,19 @@ h1 {
   margin-top: 2em;
 }
 .outline-item {
-  padding: 1em 1.5em;
-  border-radius: 10px;
-  color: white;
-  font-size: 1.25em;
+  padding: 0.7em 1.2em;
+  border-radius: 6px;
+  color: #333;
+  font-size: 1.05em;
   font-weight: bold;
+  background: #F5F5F5;
+  border-left: 5px solid #991B30;
 }
 .outline-item p { margin: 0; }
-.outline-item.primary { background: #991B30; }
-.outline-item.secondary { background: #BFBFBF; }
+.outline-item.mid {
+  background: #FAFAFA;
+  border-left-color: #C44D5E;
+}
 </style>
 
 <img src="/nabati-logo.png" style="position:absolute;top:16px;right:24px;width:80px;z-index:5;" />
