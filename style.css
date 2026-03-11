@@ -1,0 +1,17 @@
+/* Global Nabati Probation Panel Theme */
+:root {
+  --nabati-crimson: #991B30;
+  --nabati-red-accent: #E84855;
+  --slidev-theme-primary: #991B30;
+}
+
+.slidev-layout {
+  font-family: Arial, Helvetica, sans-serif !important;
+  background: #ffffff !important;
+  color: #333333;
+}
+
+.slidev-layout h1 {
+  border: none !important;
+  border-bottom: none !important;
+}

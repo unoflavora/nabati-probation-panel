@@ -1,0 +1,14 @@
+{
+  "name": "slidev-theme-nabati",
+  "version": "1.0.0",
+  "slidev": {
+    "colorSchema": "light",
+    "defaults": {
+      "fonts": {
+        "sans": "Arial",
+        "serif": "Georgia",
+        "mono": "Courier New"
+      }
+    }
+  }
+}

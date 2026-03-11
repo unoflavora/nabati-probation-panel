@@ -1,0 +1,249 @@
+:root {
+  --nabati-red: #CC0000;
+  --nabati-orange: #E8913A;
+  --nabati-gray: #BFBFBF;
+  --nabati-dark: #333333;
+  --nabati-light-blue: #D6EAF8;
+  --nabati-cream: #FFF8E7;
+  --nabati-teal: #4A8C8C;
+}
+
+/* Base slide styling */
+.slidev-layout {
+  background: #ffffff;
+  color: var(--nabati-dark);
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 2rem 3rem;
+  position: relative;
+}
+
+/* Nabati logo watermark on every slide (except cover) */
+.slidev-layout:not(.cover)::after {
+  content: '';
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  width: 80px;
+  height: 50px;
+  background: url('/nabati-logo.png') no-repeat center;
+  background-size: contain;
+  z-index: 10;
+}
+
+/* Headings */
+.slidev-layout h1 {
+  color: var(--nabati-red);
+  font-size: 2.2em;
+  font-weight: bold;
+  margin-bottom: 0.5em;
+  border: none;
+}
+
+.slidev-layout h2 {
+  color: var(--nabati-dark);
+  font-size: 1.4em;
+}
+
+/* Cover slide */
+.slidev-layout.cover {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 50%;
+  background: #ffffff;
+  position: relative;
+}
+
+.slidev-layout.cover::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 46%;
+  height: 100%;
+  background: #EDE8E0;
+}
+
+.slidev-layout.cover::after {
+  content: '';
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  width: 140px;
+  height: 86px;
+  background: url('/nabati-logo.png') no-repeat center;
+  background-size: contain;
+  z-index: 10;
+}
+
+.slidev-layout.cover h1 {
+  color: #1a1a1a;
+  font-size: 2.4em;
+  line-height: 1.15;
+  margin-bottom: 0.3em;
+}
+
+.slidev-layout.cover .subtitle {
+  color: #555555;
+  font-size: 0.95em;
+  margin-top: 2em;
+  letter-spacing: 0.5px;
+}
+
+.slidev-layout.cover .decor-triangle {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-right: 260px solid rgba(245, 230, 200, 0.45);
+  border-bottom: 480px solid transparent;
+}
+
+/* Section layout */
+.slidev-layout.section h1 {
+  color: var(--nabati-red);
+  font-size: 1.6em;
+  margin-bottom: 1.5em;
+}
+
+/* Outline items */
+.outline-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+  max-width: 75%;
+}
+
+.outline-item {
+  padding: 1em 1.5em;
+  border-radius: 8px;
+  color: white;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.outline-item p {
+  margin: 0;
+}
+
+.outline-item.orange {
+  background: var(--nabati-orange);
+}
+
+.outline-item.gray {
+  background: var(--nabati-gray);
+}
+
+/* Rating table */
+.rating-table table {
+  border-collapse: collapse;
+  margin-top: 0.5em;
+  font-size: 0.85em;
+}
+
+.rating-table th {
+  background: var(--nabati-orange) !important;
+  color: white !important;
+  padding: 0.5em 1.2em;
+  text-align: center;
+  font-weight: bold;
+}
+
+.rating-table td {
+  padding: 0.4em 1.2em;
+  text-align: center;
+  background: var(--nabati-cream);
+  border: 1px solid #e0d8c8;
+}
+
+/* Two column layout */
+.two-col {
+  display: flex;
+  gap: 1.5em;
+  font-size: 0.7em;
+}
+
+.two-col .col {
+  flex: 1;
+}
+
+.two-col .col.explanation {
+  font-size: 0.92em;
+  line-height: 1.45;
+}
+
+.two-col table {
+  font-size: 0.88em;
+}
+
+.two-col th {
+  background: var(--nabati-teal) !important;
+  color: white !important;
+  padding: 0.3em 0.5em;
+  font-size: 0.85em;
+}
+
+.two-col td {
+  padding: 0.25em 0.5em;
+  border: 1px solid #ddd;
+  font-size: 0.85em;
+}
+
+/* Formula box */
+.formula-box {
+  background: var(--nabati-cream);
+  border-left: 4px solid var(--nabati-orange);
+  padding: 1em 1.5em;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 1em;
+  font-size: 0.85em;
+}
+
+/* KPI notes */
+.kpi-notes {
+  font-size: 0.82em;
+  line-height: 1.6;
+}
+
+/* End / Thank you slide */
+.slidev-layout.end {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.slidev-layout.end h1 {
+  color: #1a1a1a;
+  font-size: 3.5em;
+  font-family: Georgia, serif;
+}
+
+/* General table styling */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th {
+  background: var(--nabati-teal);
+  color: white;
+  padding: 0.4em 0.8em;
+  font-weight: bold;
+}
+
+td {
+  padding: 0.35em 0.8em;
+  border: 1px solid #ddd;
+}
+
+/* Bullet styling */
+li {
+  margin-bottom: 0.3em;
+}
+
+/* Strong text */
+strong {
+  color: var(--nabati-dark);
+}
