@@ -318,7 +318,7 @@ h3.timeline-title {
   </div>
   <div class="org-vline"></div>
   <div class="org-node">
-    <p class="org-name">Ismet Suriakusumah</p>
+    <p class="org-name">Ismet Hasan Suriakusumah</p>
     <p class="org-role">Head of IT Enterprise & Manufacture</p>
   </div>
   <div class="org-vline"></div>
