@@ -946,39 +946,96 @@ h1 {
 
 ---
 
-# Performance Monitoring Dashboard
+# Key Performance Indicators (KPI)
 
-<div class="two-col">
-<div class="col-left">
-
-**KPI Monitoring Example (Marketing Manager)**
-
-| No | Key Performance Indicators | Category | Value Type | Weight |
-|---|---|---|---|---|
-| 1 | Sales Target Revenue | Financial | Accumulation | 20 |
-| 2 | A&P Ratio | Financial | Last Value | 20 |
-| 3 | Market Share (FY 2018) | Non Financial | Last Value | 20 |
-| 4 | Innovation Funnel | Non Financial | Average | 15 |
-| 5 | AP Web | Non Financial | Average | 15 |
-| 6 | # New Product Launch On Time | Non Financial | Average | 10 |
-|   | **Total** |  |  | **100** |
-
-</div>
-<div class="col-right">
-
-1. **Personal Data**
-2. **KPI** : measurable value demonstrating effectiveness achieving business objectives
-3. **Description** : Describe KPI
-4. **Formula** : how to measure KPI
-5. **Category KPI** :
-   - Financial (direct sales & marketing)
-   - Non-Financial (support)
-6. **Value Type** : Average / Last Value / Accumulation / Maximum
-7. **Condition** : > increase, < decrease, = equal
-8. **Unit** : %, USD, Days, etc
-9. **Weight** : total should be 100%
-
-</div>
+<div class="kpi-table-wrap">
+<table class="kpi-table">
+  <thead>
+    <tr>
+      <th>No</th>
+      <th>Key Performance Indicator</th>
+      <th>Description</th>
+      <th>Formula</th>
+      <th>Category</th>
+      <th>Value Type</th>
+      <th>Cond.</th>
+      <th>Unit</th>
+      <th>Weight</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td class="kpi-name">Enterprise Application Development</td>
+      <td>Develop and deploy enterprise applications supporting operations</td>
+      <td>Actual systems delivered / Target</td>
+      <td>Non-Financial</td>
+      <td>Average</td>
+      <td>&gt;</td>
+      <td>%</td>
+      <td class="kpi-weight">25</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td class="kpi-name">System Adoption & Utilization</td>
+      <td>Adoption of enterprise systems across departments</td>
+      <td>Active users / Target users</td>
+      <td>Non-Financial</td>
+      <td>Average</td>
+      <td>&gt;</td>
+      <td>%</td>
+      <td class="kpi-weight">20</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td class="kpi-name">Operational Digitalization</td>
+      <td>Operational activities managed through enterprise platforms</td>
+      <td>Records tracked / Target</td>
+      <td>Non-Financial</td>
+      <td>Accumulation</td>
+      <td>&gt;</td>
+      <td>%</td>
+      <td class="kpi-weight">20</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td class="kpi-name">System Performance Optimization</td>
+      <td>Improve performance of existing systems</td>
+      <td>Baseline processing time / optimized time</td>
+      <td>Non-Financial</td>
+      <td>Last Value</td>
+      <td>&gt;</td>
+      <td>%</td>
+      <td class="kpi-weight">15</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td class="kpi-name">DevOps Platform Adoption</td>
+      <td>CI/CD pipelines and development workflow usage across repositories</td>
+      <td>Pipelines executed / repositories integrated</td>
+      <td>Non-Financial</td>
+      <td>Accumulation</td>
+      <td>&gt;</td>
+      <td>%</td>
+      <td class="kpi-weight">10</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td class="kpi-name">AI Adoption</td>
+      <td>Integration of AI capabilities into enterprise systems and workflows</td>
+      <td>AI features implemented / Target</td>
+      <td>Non-Financial</td>
+      <td>Average</td>
+      <td>&gt;</td>
+      <td>%</td>
+      <td class="kpi-weight">10</td>
+    </tr>
+    <tr class="total-row">
+      <td colspan="8"><b>Total</b></td>
+      <td class="kpi-weight"><b>100</b></td>
+    </tr>
+  </tbody>
+</table>
 </div>
 
 <style>
@@ -1006,34 +1063,48 @@ h1 {
   font-size: 1.5em !important;
   margin-top: -0.2em;
 }
-.two-col {
-  display: flex;
-  gap: 1.2em;
-  font-size: 0.62em;
-  margin-top: 0.2em;
+.kpi-table-wrap {
+  margin-top: 0.3em;
+  padding: 0 0.2em;
+  overflow-x: auto;
 }
-.col-left { flex: 1.1; }
-.col-right {
-  flex: 0.9;
-  font-size: 0.95em;
-  line-height: 1.4;
-  background: #F8F8F8;
-  padding: 0.8em;
-  border-radius: 8px;
-  border-left: 3px solid #991B30;
+.kpi-table {
+  width: 100%;
+  border-collapse: collapse !important;
+  font-size: 0.52em;
 }
-table { border-collapse: collapse !important; }
-th {
-  background: #5B9BD5 !important;
+.kpi-table thead th {
+  background: #991B30 !important;
   color: white !important;
-  padding: 0.3em 0.5em !important;
-  font-size: 0.82em;
+  padding: 0.45em 0.4em !important;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+  border: none !important;
 }
-td {
-  padding: 0.22em 0.5em !important;
-  border: 1px solid #ddd !important;
-  font-size: 0.82em;
+.kpi-table tbody td {
+  padding: 0.35em 0.4em !important;
+  border: 1px solid #e0e0e0 !important;
+  color: #333;
+  vertical-align: top;
   background: white !important;
+}
+.kpi-table tbody tr:nth-child(even) td {
+  background: #F8F8F8 !important;
+}
+.kpi-table .kpi-name {
+  font-weight: 600;
+  color: #991B30;
+  white-space: nowrap;
+}
+.kpi-table .kpi-weight {
+  text-align: center;
+  font-weight: 700;
+  color: #991B30;
+}
+.kpi-table .total-row td {
+  background: #F0E6E8 !important;
+  border-top: 2px solid #991B30 !important;
 }
 </style>
 
@@ -1041,30 +1112,10 @@ td {
 
 ---
 
-# Performance Appraisal Timeline
+# KPI Monitoring Result
 
-<div class="timeline-content">
-
-<div class="timeline-card">
-  <p class="card-title">Monthly KPI Submission</p>
-  <p class="card-desc">Employee fills in Target & Result on the <b>19th - 20th</b> of every month</p>
-</div>
-
-<div class="timeline-card">
-  <p class="card-title">Quarterly Review</p>
-  <p class="card-desc">Achievement review & feedback session with direct supervisor every quarter</p>
-</div>
-
-<div class="timeline-card">
-  <p class="card-title">Mid-Year Assessment</p>
-  <p class="card-desc">Formal progress review against KPI targets at mid-year checkpoint</p>
-</div>
-
-<div class="timeline-card">
-  <p class="card-title">Year-End Appraisal</p>
-  <p class="card-desc">Final performance appraisal & rating determination based on full-year results</p>
-</div>
-
+<div class="kpi-img-wrap">
+  <img src="/kpi.png" class="kpi-img" />
 </div>
 
 <style>
@@ -1089,33 +1140,345 @@ h1 {
   position: relative;
   z-index: 2;
   color: white !important;
-  font-size: 1.8em !important;
+  font-size: 1.5em !important;
   margin-top: -0.2em;
 }
-.timeline-content {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.2em;
-  max-width: 88%;
-  margin: 1.5em auto 0 auto;
+.kpi-img-wrap {
+  margin-top: 0.3em;
+  display: flex;
+  justify-content: center;
 }
-.timeline-card {
-  background: #F8F8F8;
-  border-left: 4px solid #991B30;
-  padding: 1em 1.2em;
-  border-radius: 0 8px 8px 0;
+.kpi-img {
+  max-width: 100%;
+  max-height: 78%;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
 }
-.card-title {
-  font-weight: bold;
+</style>
+
+<img src="/nabati-logo.png" style="position:absolute;top:16px;right:24px;width:80px;z-index:5;" />
+
+---
+
+# Action Plan for Enterprise Systems Improvement
+
+<div class="ap-table-wrap">
+<table class="ap-table">
+  <thead>
+    <tr>
+      <th rowspan="2">No</th>
+      <th rowspan="2">Situation Analysis</th>
+      <th rowspan="2">Problem Analysis</th>
+      <th rowspan="2">Decision / Solution</th>
+      <th rowspan="2">Target</th>
+      <th rowspan="2">Plan</th>
+      <th colspan="10" class="timeline-header">Timeline (Month)</th>
+    </tr>
+    <tr>
+      <th class="month-th">3</th>
+      <th class="month-th">4</th>
+      <th class="month-th">5</th>
+      <th class="month-th">6</th>
+      <th class="month-th">7</th>
+      <th class="month-th">8</th>
+      <th class="month-th">9</th>
+      <th class="month-th">10</th>
+      <th class="month-th">11</th>
+      <th class="month-th">12</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Increasing usage of enterprise systems (PMS, Genba, ASK IT)</td>
+      <td>Risk of system downtime or data inconsistency</td>
+      <td class="ap-solution">Implement data reliability architecture</td>
+      <td>Ensure reliable operational data</td>
+      <td>Master–slave databases, automated backups, ClickHouse transaction history</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Growing number of users and workloads</td>
+      <td>Current architecture may limit scalability</td>
+      <td class="ap-solution">Implement scalable architecture</td>
+      <td>Support growing enterprise applications</td>
+      <td>Stateless services, API gateway, event-driven architecture using Kafka and RabbitMQ</td>
+      <td></td>
+      <td></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Increasing system complexity across applications</td>
+      <td>Difficult to trace issues and system behavior</td>
+      <td class="ap-solution">Standardize observability across systems</td>
+      <td>Improve maintainability and debugging efficiency</td>
+      <td>OpenTelemetry tracing and centralized monitoring via HyperDX</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Increasing operational data and documentation needs</td>
+      <td>Manual analysis and document preparation reduce productivity</td>
+      <td class="ap-solution">Expand AI capabilities across enterprise systems</td>
+      <td>Improve employee productivity and insights</td>
+      <td>AI summaries, automated reports, AI-generated documents, and AI co-assistant for users</td>
+      <td></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Growing development activity across repositories</td>
+      <td>Need to improve CI/CD usage and automation across teams</td>
+      <td class="ap-solution">Increase DevOps adoption</td>
+      <td>Improve development efficiency and deployment reliability</td>
+      <td>Expand GitLab CI/CD usage, improve pipeline automation, and activate additional runners</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Early-stage deployment of ASK IT Enterprise</td>
+      <td>Need continuous improvements based on user needs</td>
+      <td class="ap-solution">Enhance system capabilities</td>
+      <td>Improve IT support efficiency</td>
+      <td>AI-assisted responses for support tickets and feature enhancements based on user feedback</td>
+      <td></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Enterprise systems store growing volumes of critical files and documents</td>
+      <td>No centralized object storage; files stored locally with limited backup and access control</td>
+      <td class="ap-solution">Implement S3 storage with backup & security</td>
+      <td>Secure and reliable file management</td>
+      <td>S3-compatible object storage (MinIO), automated backup policies, encryption at rest, access control policies, and secure pre-signed URLs</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>HCPortal is a critical HR system used across the organization</td>
+      <td>Frequent feature requests, bug fixes, and integration needs from HC department</td>
+      <td class="ap-solution">Support & enhance HCPortal</td>
+      <td>Ensure stable and improved HR operations</td>
+      <td>Bug fixes, feature enhancements, module integration, and user support for HCPortal</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Genba Apps actively used for leadership inspection across factories</td>
+      <td>Ongoing need for feature improvements and new inspection workflows</td>
+      <td class="ap-solution">Support & enhance Genba Apps</td>
+      <td>Improve inspection management efficiency</td>
+      <td>New inspection types, reporting enhancements, dashboard improvements, and user support</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>PMS is central to project coordination across departments</td>
+      <td>Continuous improvement needed based on user feedback and new requirements</td>
+      <td class="ap-solution">Support & enhance PMS</td>
+      <td>Strengthen project management capabilities</td>
+      <td>Feature enhancements, reporting improvements, workflow automation, and user support</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Enterprise systems depend on stable server and network infrastructure</td>
+      <td>Infrastructure issues can cause downtime and affect all applications</td>
+      <td class="ap-solution">IT infrastructure management</td>
+      <td>Ensure high availability and reliability</td>
+      <td>Server maintenance, network monitoring, capacity planning, security patching, and disaster recovery</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<p class="ap-closing">Focus for the next year: Building reliable, scalable, and intelligent enterprise systems that improve operational efficiency and developer productivity.</p>
+
+<style>
+.slidev-layout {
+  position: relative;
+}
+.slidev-layout::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 80px;
+  background: #991B30;
+}
+.slidev-layout::after {
+  content: '';
+  position: absolute;
+  bottom: 0; right: 0;
+  border-bottom: 80px solid #991B30;
+  border-left: 120px solid transparent;
+}
+h1 {
+  position: relative;
+  z-index: 2;
+  color: white !important;
+  font-size: 1.25em !important;
+  margin-top: -0.2em;
+}
+.ap-table-wrap {
+  margin-top: 0.2em;
+  padding: 0 0.1em;
+  overflow-x: auto;
+}
+.ap-table {
+  width: 100%;
+  border-collapse: collapse !important;
+  font-size: 0.38em;
+}
+.ap-table thead th {
+  background: #991B30 !important;
+  color: white !important;
+  padding: 0.4em 0.35em !important;
+  font-weight: 700;
+  text-align: left;
+  white-space: nowrap;
+  border: 1px solid #7a1526 !important;
+}
+.ap-table thead th.timeline-header {
+  text-align: center;
+  font-size: 1.1em;
+  letter-spacing: 0.5px;
+}
+.ap-table thead th.month-th {
+  text-align: center;
+  padding: 0.25em 0.15em !important;
+  min-width: 18px;
+  font-size: 0.95em;
+}
+.ap-table tbody td {
+  padding: 0.3em 0.35em !important;
+  border: 1px solid #e0e0e0 !important;
+  color: #444;
+  vertical-align: top;
+  background: white !important;
+  line-height: 1.35;
+}
+.ap-table tbody tr:nth-child(even) td {
+  background: #F8F8F8 !important;
+}
+.ap-table tbody td:first-child {
+  text-align: center;
+  font-weight: 700;
   color: #991B30;
-  font-size: 1em;
-  margin: 0 0 0.3em 0;
 }
-.card-desc {
+.ap-solution {
+  font-weight: 600;
+  color: #991B30 !important;
+}
+.ap-table tbody tr td.hl {
+  background: #E84855 !important;
+  border-color: #c93640 !important;
+}
+.ap-closing {
+  margin-top: 0.35em;
+  font-size: 0.52em;
   color: #555;
-  font-size: 0.85em;
-  line-height: 1.5;
-  margin: 0;
+  font-style: italic;
+  text-align: center;
+  border-top: 1px solid #eee;
+  padding-top: 0.3em;
 }
 </style>
 
