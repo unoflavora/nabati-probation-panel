@@ -772,6 +772,7 @@ h1 {
     <div class="hero-pills">
       <span class="pill">PMS: 210 users</span>
       <span class="pill">Genba: 419 users</span>
+      <span class="pill gitlab">Gitlab: 28 users</span>
     </div>
   </div>
 
@@ -794,6 +795,13 @@ h1 {
       <div class="metric-entry"><span class="big-num">165,682</span><span class="metric-lbl">notifications</span></div>
       <div class="metric-entry"><span class="big-num">398</span><span class="metric-lbl">meeting minutes</span></div>
       <div class="metric-entry"><span class="big-num">19</span><span class="metric-lbl">Teams meetings</span></div>
+    </div>
+    <div class="metric-col">
+      <p class="col-title"><carbon-flow class="col-icon" /> DevOps / GitLab</p>
+      <div class="metric-entry"><span class="big-num">153</span><span class="metric-lbl">repositories</span></div>
+      <div class="metric-entry"><span class="big-num">~1,160</span><span class="metric-lbl">CI/CD pipelines</span></div>
+      <div class="metric-entry"><span class="big-num">1,658</span><span class="metric-lbl">jobs executed</span></div>
+      <div class="metric-entry"><span class="big-num">190.5h</span><span class="metric-lbl">total CI run time</span></div>
     </div>
   </div>
 
@@ -856,31 +864,31 @@ h1 {
   gap: 0.5em;
 }
 .hero-icon { font-size: 1.3em; opacity: 0.8; }
-.hero-num { font-size: 1.8em; font-weight: 900; }
-.hero-label { font-size: 0.8em; opacity: 0.85; }
-.hero-pills { display: flex; gap: 0.4em; }
+.hero-num { font-size: 1.6em; font-weight: 900; }
+.hero-label { font-size: 0.72em; opacity: 0.85; }
+.hero-pills { display: flex; gap: 0.35em; flex-wrap: wrap; }
 .pill {
   background: rgba(255,255,255,0.2);
-  padding: 0.15em 0.6em;
+  padding: 0.12em 0.5em;
   border-radius: 12px;
-  font-size: 0.72em;
+  font-size: 0.65em;
 }
 .metrics-row {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 0.5em;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 0.4em;
 }
 .metric-col {
   background: #F8F8F8;
   border-radius: 6px;
-  padding: 0.4em 0.7em;
+  padding: 0.35em 0.55em;
   border-top: 3px solid #991B30;
 }
 .col-title {
   font-weight: bold;
   color: #991B30;
-  font-size: 0.8em;
-  margin: 0 0 0.3em 0;
+  font-size: 0.72em;
+  margin: 0 0 0.2em 0;
   display: flex;
   align-items: center;
   gap: 0.25em;
@@ -890,16 +898,20 @@ h1 {
   display: flex;
   align-items: baseline;
   gap: 0.3em;
-  margin-bottom: 0.05em;
+  margin-bottom: 0.02em;
 }
 .big-num {
-  font-size: 1.05em;
+  font-size: 0.95em;
   font-weight: 900;
   color: #333;
 }
 .metric-lbl {
-  font-size: 0.68em;
+  font-size: 0.6em;
   color: #888;
+}
+.pill.gitlab {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
 }
 .perf-bar {
   display: flex;
@@ -1190,37 +1202,37 @@ h1 {
   <tbody>
     <tr>
       <td>1</td>
-      <td>Increasing usage of enterprise systems (PMS, Genba, ASK IT)</td>
-      <td>Risk of system downtime or data inconsistency</td>
-      <td class="ap-solution">Implement data reliability architecture</td>
-      <td>Ensure reliable operational data</td>
-      <td>Master–slave databases, automated backups, ClickHouse transaction history</td>
+      <td>Increasing operational data and documentation needs</td>
+      <td>Manual analysis and document preparation reduce productivity</td>
+      <td class="ap-solution">Expand AI capabilities across enterprise systems</td>
+      <td>Improve employee productivity and insights</td>
+      <td>AI summaries, automated reports, AI-generated documents, and AI co-assistant for users</td>
+      <td></td>
       <td class="hl"></td>
       <td class="hl"></td>
       <td class="hl"></td>
       <td class="hl"></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
       <td></td>
       <td></td>
     </tr>
     <tr>
       <td>2</td>
-      <td>Growing number of users and workloads</td>
-      <td>Current architecture may limit scalability</td>
-      <td class="ap-solution">Implement scalable architecture</td>
-      <td>Support growing enterprise applications</td>
-      <td>Stateless services, API gateway, event-driven architecture using Kafka and RabbitMQ</td>
+      <td>Growing development activity across repositories</td>
+      <td>Need to improve CI/CD usage and automation across teams</td>
+      <td class="ap-solution">Increase DevOps adoption</td>
+      <td>Improve development efficiency and deployment reliability</td>
+      <td>Expand GitLab CI/CD usage, improve pipeline automation, and activate additional runners</td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
       <td></td>
       <td></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
@@ -1244,13 +1256,13 @@ h1 {
     </tr>
     <tr>
       <td>4</td>
-      <td>Increasing operational data and documentation needs</td>
-      <td>Manual analysis and document preparation reduce productivity</td>
-      <td class="ap-solution">Expand AI capabilities across enterprise systems</td>
-      <td>Improve employee productivity and insights</td>
-      <td>AI summaries, automated reports, AI-generated documents, and AI co-assistant for users</td>
+      <td>Growing number of users and workloads</td>
+      <td>Current architecture may limit scalability</td>
+      <td class="ap-solution">Implement scalable architecture</td>
+      <td>Support growing enterprise applications</td>
+      <td>Stateless services, API gateway, event-driven architecture using Kafka and RabbitMQ</td>
       <td></td>
-      <td class="hl"></td>
+      <td></td>
       <td class="hl"></td>
       <td class="hl"></td>
       <td class="hl"></td>
@@ -1262,16 +1274,16 @@ h1 {
     </tr>
     <tr>
       <td>5</td>
-      <td>Growing development activity across repositories</td>
-      <td>Need to improve CI/CD usage and automation across teams</td>
-      <td class="ap-solution">Increase DevOps adoption</td>
-      <td>Improve development efficiency and deployment reliability</td>
-      <td>Expand GitLab CI/CD usage, improve pipeline automation, and activate additional runners</td>
+      <td>Increasing usage of enterprise systems (PMS, Genba, ASK IT)</td>
+      <td>Risk of system downtime or data inconsistency</td>
+      <td class="ap-solution">Implement data reliability architecture</td>
+      <td>Ensure reliable operational data</td>
+      <td>Master–slave databases, automated backups, ClickHouse transaction history</td>
       <td class="hl"></td>
       <td class="hl"></td>
       <td class="hl"></td>
       <td class="hl"></td>
-      <td class="hl"></td>
+      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -1280,24 +1292,6 @@ h1 {
     </tr>
     <tr>
       <td>6</td>
-      <td>Early-stage deployment of ASK IT Enterprise</td>
-      <td>Need continuous improvements based on user needs</td>
-      <td class="ap-solution">Enhance system capabilities</td>
-      <td>Improve IT support efficiency</td>
-      <td>AI-assisted responses for support tickets and feature enhancements based on user feedback</td>
-      <td></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-      <td class="hl"></td>
-    </tr>
-    <tr>
-      <td>7</td>
       <td>Enterprise systems store growing volumes of critical files and documents</td>
       <td>No centralized object storage; files stored locally with limited backup and access control</td>
       <td class="ap-solution">Implement S3 storage with backup & security</td>
@@ -1313,6 +1307,24 @@ h1 {
       <td></td>
       <td></td>
       <td></td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Early-stage deployment of ASK IT Enterprise</td>
+      <td>Need continuous improvements based on user needs</td>
+      <td class="ap-solution">Enhance ASK IT Enterprise</td>
+      <td>Improve IT support efficiency</td>
+      <td>AI-assisted responses for support tickets and feature enhancements based on user feedback</td>
+      <td></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
+      <td class="hl"></td>
     </tr>
     <tr>
       <td>8</td>
@@ -1390,7 +1402,7 @@ h1 {
 </table>
 </div>
 
-<p class="ap-closing">Focus for the next year: Building reliable, scalable, and intelligent enterprise systems that improve operational efficiency and developer productivity.</p>
+<p class="ap-closing">Focus for the next year: AI-driven productivity, DevOps maturity, scalable architecture, and continuous support for enterprise systems.</p>
 
 <style>
 .slidev-layout {
