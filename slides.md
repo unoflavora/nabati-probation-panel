@@ -110,8 +110,10 @@ h2.name {
   <div class="outline-item dark"><p>1. Personal Data</p></div>
   <div class="outline-item mid"><p>2. Job Description & Organization Structure</p></div>
   <div class="outline-item dark"><p>3. Problem Analysis & Solutions Implemented</p></div>
-  <div class="outline-item mid"><p>4. Key Performance Indicators (KPI)</p></div>
-  <div class="outline-item dark"><p>5. Action Plan</p></div>
+  <div class="outline-item mid"><p>4. Key Contributions</p></div>
+  <div class="outline-item dark"><p>5. Key Performance Indicators (KPI)</p></div>
+  <div class="outline-item mid"><p>6. Challenges & Ownership</p></div>
+  <div class="outline-item dark"><p>7. Action Plan</p></div>
 </div>
 
 <style>
@@ -142,15 +144,15 @@ h1 {
 .outline-items {
   display: flex;
   flex-direction: column;
-  gap: 1em;
+  gap: 0.55em;
   max-width: 78%;
-  margin: 1.5em auto 0 auto;
+  margin: 1em auto 0 auto;
 }
 .outline-item {
-  padding: 0.7em 1.2em;
+  padding: 0.45em 1.2em;
   border-radius: 6px;
   color: #333;
-  font-size: 1.05em;
+  font-size: 0.95em;
   font-weight: bold;
   background: #F5F5F5;
   border-left: 5px solid #991B30;
@@ -208,6 +210,7 @@ h1 {
     <p class="detail"><b>PT Kaldu Sari Nabati Indonesia</b><br>IT Enterprise Application Functional - HC</p>
   </div>
 </div>
+
 
 </div>
 </div>
@@ -298,6 +301,27 @@ h3.timeline-title {
   color: #333;
   margin: 0.1em 0 0 0;
   line-height: 1.3;
+}
+.career-note {
+  margin-top: 0.8em;
+  padding: 0.4em 0.7em;
+  background: linear-gradient(135deg, #FFF5F5, #FFF);
+  border-left: 3px solid #E84855;
+  border-radius: 4px;
+}
+.career-label {
+  font-size: 0.7em;
+  font-weight: 800;
+  color: #991B30;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 0.15em 0;
+}
+.career-desc {
+  font-size: 0.65em;
+  color: #555;
+  line-height: 1.4;
+  margin: 0;
 }
 </style>
 
@@ -539,6 +563,14 @@ h3.role-title {
       <p class="problem-desc">Monitoring and debugging relied on direct server access with limited centralized logging, making it difficult to trace system issues or analyze system behavior in real time.</p>
     </div>
   </div>
+  <div class="problem-row">
+    <div class="problem-num">6</div>
+    <div class="problem-ic"><carbon-locked /></div>
+    <div class="problem-text">
+      <p class="problem-title">Deployment Process</p>
+      <p class="problem-desc">No formal approval process for production deployments — anyone with server access could push changes directly without code review, testing gates, or change management controls.</p>
+    </div>
+  </div>
 </div>
 
 <style>
@@ -772,7 +804,6 @@ h1 {
     <div class="hero-pills">
       <span class="pill">PMS: 210 users</span>
       <span class="pill">Genba: 419 users</span>
-      <span class="pill gitlab">Gitlab: 28 users</span>
     </div>
   </div>
 
@@ -909,10 +940,6 @@ h1 {
   font-size: 0.6em;
   color: #888;
 }
-.pill.gitlab {
-  background: rgba(255,255,255,0.15);
-  border: 1px solid rgba(255,255,255,0.3);
-}
 .perf-bar {
   display: flex;
   align-items: center;
@@ -951,6 +978,230 @@ h1 {
   color: #888;
   font-style: italic;
   text-align: center;
+}
+</style>
+
+<img src="/nabati-logo.png" style="position:absolute;top:16px;right:24px;width:80px;z-index:5;" />
+
+---
+
+# Key Contributions
+
+<div class="contrib-role-bar">
+  <carbon-user-multiple class="role-bar-icon" />
+  <span class="role-bar-text">Led system development end-to-end — coordinating with manager and developers while serving as primary architect and implementor.</span>
+</div>
+<div class="contrib-wrap">
+  <div class="contrib-col outsource">
+    <div class="contrib-phase">
+      <div class="phase-badge outsource-badge">As Outsource</div>
+      <div class="phase-period">2024 – 2025</div>
+    </div>
+    <div class="contrib-item">
+      <div class="contrib-icon"><carbon-application-web /></div>
+      <div class="contrib-text">
+        <p class="contrib-title">Built PMS from scratch</p>
+        <p class="contrib-desc">Full-stack development of project management system — project planning, MOM documentation, daily logs, concerns tracking, and automated Teams notifications for 210+ users</p>
+      </div>
+    </div>
+    <div class="contrib-item">
+      <div class="contrib-icon"><carbon-search /></div>
+      <div class="contrib-text">
+        <p class="contrib-title">Built Genba Apps from scratch</p>
+        <p class="contrib-desc">End-to-end inspection management platform — findings capture, root cause analysis, resolution tracking, standardization, and factory reporting for 419+ users</p>
+      </div>
+    </div>
+    <div class="contrib-item">
+      <div class="contrib-icon"><carbon-cloud-monitoring /></div>
+      <div class="contrib-text">
+        <p class="contrib-title">Observability & DevOps infrastructure</p>
+        <p class="contrib-desc">Built centralized logging and tracing with OpenTelemetry + HyperDX. Set up GitLab CI/CD pipelines for automated testing and deployment workflows</p>
+      </div>
+    </div>
+    <div class="contrib-item">
+      <div class="contrib-icon"><carbon-code /></div>
+      <div class="contrib-text">
+        <p class="contrib-title">HCPortal development support</p>
+        <p class="contrib-desc">Feature development, performance optimization, bug fixes, and system integration for the core HR portal</p>
+      </div>
+    </div>
+  </div>
+  <div class="contrib-divider">
+    <div class="divider-line"></div>
+    <div class="divider-arrow"><carbon-arrow-right /></div>
+    <div class="divider-line"></div>
+  </div>
+  <div class="contrib-col probation">
+    <div class="contrib-phase">
+      <div class="phase-badge probation-badge">During Probation</div>
+      <div class="phase-period">Jan – Mar 2026</div>
+    </div>
+    <div class="contrib-item highlight">
+      <div class="contrib-icon"><carbon-headset /></div>
+      <div class="contrib-text">
+        <p class="contrib-title">Developed ASK IT Enterprise</p>
+        <p class="contrib-desc">Built new internal IT support platform from scratch — structured ticketing system, real-time chat, SLA tracking, and measurable performance metrics</p>
+      </div>
+    </div>
+    <div class="contrib-item highlight">
+      <div class="contrib-icon"><carbon-meter /></div>
+      <div class="contrib-text">
+        <p class="contrib-title">Attendance report optimization</p>
+        <p class="contrib-desc">Re-engineered legacy query processing pipeline, reducing report generation from 45 min to 10 sec (~99.6% improvement)</p>
+      </div>
+    </div>
+    <div class="contrib-item">
+      <div class="contrib-icon"><carbon-settings-adjust /></div>
+      <div class="contrib-text">
+        <p class="contrib-title">Maintenance & continuous improvements</p>
+        <p class="contrib-desc">Ongoing support for PMS, Genba Apps, and HCPortal — bug fixes, feature enhancements, user support, and stakeholder coordination</p>
+      </div>
+    </div>
+    <div class="contrib-item">
+      <div class="contrib-icon"><carbon-server-proxy /></div>
+      <div class="contrib-text">
+        <p class="contrib-title">Infrastructure & DevOps</p>
+        <p class="contrib-desc">Server administration, GitLab CI/CD maintenance, production deployments, and infrastructure monitoring</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.slidev-layout {
+  position: relative;
+}
+.slidev-layout::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 80px;
+  background: #991B30;
+}
+.slidev-layout::after {
+  content: '';
+  position: absolute;
+  bottom: 0; right: 0;
+  border-bottom: 80px solid #991B30;
+  border-left: 120px solid transparent;
+}
+h1 {
+  position: relative;
+  z-index: 2;
+  color: white !important;
+  font-size: 1.5em !important;
+  margin-top: -0.2em;
+}
+.contrib-role-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  background: #F8F8F8;
+  border-left: 4px solid #991B30;
+  border-radius: 4px;
+  padding: 0.3em 0.8em;
+  margin: 0.2em 0.2em 0.1em 0.2em;
+}
+.role-bar-icon {
+  color: #991B30;
+  font-size: 1em;
+  flex-shrink: 0;
+}
+.role-bar-text {
+  font-size: 0.65em;
+  color: #555;
+  line-height: 1.4;
+}
+.contrib-wrap {
+  display: flex;
+  gap: 0.5em;
+  margin-top: 1em;
+  padding: 0 0.2em;
+  align-items: stretch;
+  flex: 1;
+}
+.contrib-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+}
+.contrib-phase {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 0.1em;
+}
+.phase-badge {
+  font-size: 0.65em;
+  font-weight: 800;
+  padding: 0.15em 0.6em;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.outsource-badge {
+  background: #F0E6E8;
+  color: #991B30;
+}
+.probation-badge {
+  background: #991B30;
+  color: white;
+}
+.phase-period {
+  font-size: 0.58em;
+  color: #999;
+  font-weight: 600;
+}
+.contrib-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4em;
+  padding: 0.35em 0.55em;
+  background: #F8F8F8;
+  border-radius: 5px;
+  border-left: 3px solid #ddd;
+  flex: 1;
+}
+.contrib-item.highlight {
+  background: #FFF5F5;
+  border-left: 3px solid #E84855;
+}
+.contrib-icon {
+  flex-shrink: 0;
+  color: #991B30;
+  font-size: 1em;
+  margin-top: 0.1em;
+  display: flex;
+}
+.contrib-title {
+  font-weight: 700;
+  color: #333;
+  font-size: 0.7em;
+  margin: 0;
+}
+.contrib-desc {
+  font-size: 0.56em;
+  color: #777;
+  line-height: 1.4;
+  margin: 0.1em 0 0 0;
+}
+.contrib-divider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3em;
+  padding: 0 0.1em;
+}
+.divider-line {
+  width: 2px;
+  flex: 1;
+  background: linear-gradient(to bottom, transparent, #991B30, transparent);
+}
+.divider-arrow {
+  color: #991B30;
+  font-size: 1em;
 }
 </style>
 
@@ -1165,6 +1416,200 @@ h1 {
   max-height: 78%;
   border-radius: 4px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+</style>
+
+<img src="/nabati-logo.png" style="position:absolute;top:16px;right:24px;width:80px;z-index:5;" />
+
+---
+
+# Challenges & Ownership
+
+<div class="challenge-wrap">
+  <div class="challenge-intro">
+    <p>Transitioning from <b>outsource developer</b> to <b>permanent system owner</b> — now fully responsible for the systems I built.</p>
+  </div>
+  <div class="challenge-cards">
+    <div class="challenge-card">
+      <div class="card-header">
+        <carbon-user-role class="card-icon" />
+        <span>Responsibility Shift</span>
+      </div>
+      <p class="card-body">From <b>building features</b> to <b>owning the full lifecycle</b> — reliability, user support, system roadmap, and production incidents are now my direct responsibility.</p>
+      <div class="card-example">
+        <p><carbon-checkmark-outline class="ex-icon" /> Own production stability for PMS (210 users) and Genba (419 users)</p>
+        <p><carbon-checkmark-outline class="ex-icon" /> Handle incident response and root cause resolution</p>
+        <p><carbon-checkmark-outline class="ex-icon" /> Define system roadmap and prioritize improvements</p>
+      </div>
+    </div>
+    <div class="challenge-card">
+      <div class="card-header">
+        <carbon-collaborate class="card-icon" />
+        <span>Stakeholder Management</span>
+      </div>
+      <p class="card-body">Coordinating directly with <b>HC department</b>, <b>factory teams</b>, and <b>IT leadership</b> to align system priorities with organizational needs.</p>
+      <div class="card-example">
+        <p><carbon-checkmark-outline class="ex-icon" /> Gather requirements from business users across departments</p>
+        <p><carbon-checkmark-outline class="ex-icon" /> Translate business needs into technical specifications</p>
+        <p><carbon-checkmark-outline class="ex-icon" /> Report progress and manage expectations with leadership</p>
+      </div>
+    </div>
+    <div class="challenge-card">
+      <div class="card-header">
+        <carbon-scale class="card-icon" />
+        <span>Balancing Priorities</span>
+      </div>
+      <p class="card-body">Maintaining and improving <b>existing systems</b> (PMS, Genba, HCPortal) while simultaneously delivering <b>new projects</b> (ASK IT Enterprise).</p>
+      <div class="card-example">
+        <p><carbon-checkmark-outline class="ex-icon" /> Daily support for 3 production systems in parallel</p>
+        <p><carbon-checkmark-outline class="ex-icon" /> New development (ASK IT) alongside maintenance work</p>
+        <p><carbon-checkmark-outline class="ex-icon" /> Infrastructure and DevOps tasks across all systems</p>
+      </div>
+    </div>
+  </div>
+  <div class="growth-bar">
+    <carbon-growth class="growth-icon" />
+    <div class="growth-content">
+      <p class="growth-title">What I Learned</p>
+      <p class="growth-text">Ownership means thinking beyond code — understanding business impact, managing expectations, and ensuring systems serve their users reliably every day. The transition from outsource to permanent gave me a broader perspective on how to build systems that truly serve the organization long-term.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+.slidev-layout {
+  position: relative;
+}
+.slidev-layout::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 80px;
+  background: #991B30;
+}
+.slidev-layout::after {
+  content: '';
+  position: absolute;
+  bottom: 0; right: 0;
+  border-bottom: 80px solid #991B30;
+  border-left: 120px solid transparent;
+}
+h1 {
+  position: relative;
+  z-index: 2;
+  color: white !important;
+  font-size: 1.5em !important;
+  margin-top: -0.2em;
+}
+.challenge-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  margin-top: 0.2em;
+  padding: 0 0.3em;
+  flex: 1;
+}
+.challenge-intro {
+  text-align: center;
+  padding: 0.35em 1em;
+  background: #F8F8F8;
+  border-radius: 6px;
+  border-left: 4px solid #991B30;
+}
+.challenge-intro p {
+  font-size: 0.75em;
+  color: #444;
+  margin: 0;
+  line-height: 1.5;
+}
+.challenge-intro b {
+  color: #991B30;
+}
+.challenge-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.5em;
+  flex: 1;
+}
+.challenge-card {
+  background: white;
+  border-radius: 6px;
+  padding: 0.5em 0.6em;
+  border: 1px solid #eee;
+  border-top: 3px solid #E84855;
+  display: flex;
+  flex-direction: column;
+}
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  font-size: 0.72em;
+  font-weight: 800;
+  color: #991B30;
+  margin-bottom: 0.3em;
+}
+.card-icon {
+  font-size: 1.15em;
+}
+.card-body {
+  font-size: 0.62em;
+  color: #555;
+  line-height: 1.45;
+  margin: 0;
+}
+.card-body b {
+  color: #333;
+}
+.card-example {
+  margin-top: 0.35em;
+  padding-top: 0.3em;
+  border-top: 1px solid #f0f0f0;
+  flex: 1;
+}
+.card-example p {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.25em;
+  font-size: 0.55em;
+  color: #666;
+  margin: 0 0 0.2em 0;
+  line-height: 1.35;
+}
+.ex-icon {
+  color: #2ecc71;
+  font-size: 0.95em;
+  flex-shrink: 0;
+  margin-top: 0.05em;
+}
+.growth-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  background: linear-gradient(135deg, #FFF5F5, #FFF8F0);
+  border: 1px solid #E8913A;
+  border-radius: 6px;
+  padding: 0.45em 1em;
+}
+.growth-icon {
+  color: #E8913A;
+  font-size: 1.3em;
+  flex-shrink: 0;
+}
+.growth-content {
+  flex: 1;
+}
+.growth-title {
+  font-size: 0.72em;
+  font-weight: 800;
+  color: #991B30;
+  margin: 0 0 0.1em 0;
+}
+.growth-text {
+  font-size: 0.62em;
+  color: #555;
+  line-height: 1.4;
+  margin: 0;
 }
 </style>
 
@@ -1500,9 +1945,12 @@ h1 {
 
 # Thank You
 
+<p class="closing-statement">Ready to contribute as a member of the IT Enterprise Application team — building reliable, intelligent systems that support Nabati's operations.</p>
+
 <style>
 .slidev-layout {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
@@ -1521,6 +1969,14 @@ h1 {
   bottom: 0; right: 0;
   border-bottom: 80px solid #991B30;
   border-left: 120px solid transparent;
+}
+.closing-statement {
+  font-size: 0.85em;
+  color: #666;
+  font-style: italic;
+  max-width: 70%;
+  line-height: 1.5;
+  margin-top: -0.5em;
 }
 h1 {
   color: #1a1a1a !important;
